@@ -1,0 +1,8 @@
+# M1DKN1GHT Cobalt Blue Tactical Waterfall (Obsidian -> Deep Navy -> Cobalt -> Ice Cyan -> Crimson Peak)
+0,6,9,16
+48,10,26,64
+96,18,68,162
+144,28,136,255
+188,92,212,255
+224,220,244,255
+246,255,58,48

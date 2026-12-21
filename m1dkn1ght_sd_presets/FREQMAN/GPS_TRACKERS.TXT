@@ -1,0 +1,18 @@
+# M1DKN1GHT Live RF GPS & Asset Tracker Bank
+f=144390000,d=APRS US GPS Trackers
+f=144800000,d=APRS EU GPS Trackers
+f=145825000,d=APRS ISS Space Digi
+f=161975000,d=AIS Marine GPS CH-A
+f=162025000,d=AIS Marine GPS CH-B
+f=400150000,d=Radiosonde GPS Low
+f=402000000,d=Radiosonde GPS Mid1
+f=403000000,d=Radiosonde GPS Mid2
+f=404500000,d=Radiosonde GPS High
+f=405500000,d=Radiosonde GPS Top
+f=406025000,d=EPIRB/ELT Distress
+f=433920000,d=ISM 433 LoRa/Tracker
+f=906875000,d=Meshtastic US LongFast
+f=915000000,d=US 915 LoRa GPS Track
+f=1090000000,d=ADS-B Aircraft GPS
+f=978000000,d=UAT 978 Aviation GPS
+f=1575420000,d=GPS L1 C/A Reference

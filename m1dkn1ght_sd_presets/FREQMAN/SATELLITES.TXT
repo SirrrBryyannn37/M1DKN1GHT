@@ -1,0 +1,24 @@
+# M1DKN1GHT Satellite & Weather Watch Bank (US/Global)
+f=137100000,d=NOAA-19 Weather APT
+f=137620000,d=NOAA-15 Weather APT
+f=137912500,d=NOAA-18 Weather APT
+f=137900000,d=METEOR-M2-3/4 LRPT
+f=137100000,d=METEOR-M2 Alt LRPT
+f=137225000,d=ORBCOMM Sat Downlink 1
+f=137440000,d=ORBCOMM Sat Downlink 2
+f=137662500,d=ORBCOMM Sat Downlink 3
+f=137712500,d=ORBCOMM Sat Downlink 4
+f=145800000,d=ISS Voice / SSTV PD120
+f=145825000,d=ISS APRS Packet Digi
+f=437800000,d=ISS Crossband Rptr DN
+f=145990000,d=ISS Crossband Rptr UP
+f=436795000,d=SO-50 FM Sat Downlink
+f=145960000,d=AO-91 RadFxSat Downlink
+f=435350000,d=AO-92 Fox-1D Downlink
+f=436888000,d=ISS/CubeSat 70cm Beacon
+f=435850000,d=FO-29 Linear Downlink
+f=1545000000,d=Inmarsat-4 L-Band AERO
+f=1575420000,d=GPS L1 C/A Carrier
+f=1621250000,d=Iridium Sat Pager/Burst
+f=1694100000,d=GOES-16/18 HRIT Weather
+f=1702500000,d=NOAA/MetOp HRPT L-Band

@@ -1,0 +1,27 @@
+# M1DKN1GHT TSCM Covert Bugs, Hidden Cameras & Tracker Sweep Bank (PASSIVE RX ONLY)
+f=88500000,d=FM Room Bug Low
+f=107500000,d=FM Room Bug High
+f=139000000,d=VHF Covert Bug 139
+f=166500000,d=VHF Body Wire 166
+f=173250000,d=VHF Covert Bug 173
+f=315000000,d=US 315M Car/TPMS/Bug
+f=403500000,d=UHF Covert Bug 403
+f=418000000,d=UHF Covert Bug 418
+f=433920000,d=433M ISM Bug/TPMS
+f=450500000,d=UHF Room Mic 450
+f=467850000,d=UHF Body Wire 467
+f=908420000,d=Z-Wave US Sensor
+f=915000000,d=915M LoRa/ISM Tracker
+f=1080000000,d=1.08G Wireless SpyCam
+f=1200000000,d=1.20G Wireless SpyCam
+f=1280000000,d=1.28G Wireless SpyCam
+f=1925000000,d=DECT 6.0 Cordless Bug
+f=2402000000,d=AirTag/Tile BLE Ch37
+f=2412000000,d=2.4G WiFi SpyCam Ch1
+f=2426000000,d=AirTag/Tile BLE Ch38
+f=2437000000,d=2.4G WiFi SpyCam Ch6
+f=2462000000,d=2.4G WiFi SpyCam Ch11
+f=2480000000,d=AirTag/Tile BLE Ch39
+f=5740000000,d=5.8G Hidden Vid Low
+f=5800000000,d=5.8G Hidden Vid Mid
+f=5865000000,d=5.8G Hidden Vid High
